@@ -3,7 +3,7 @@
 ARG KUBERNETES_VERSION="v1.37.3"
 
 FROM registry.k8s.io/kubectl:$KUBERNETES_VERSION AS kubectl
-FROM alpine:3.24.4 AS base
+FROM alpine:3.25.0 AS base
 
 FROM base AS doggo
 WORKDIR /app
