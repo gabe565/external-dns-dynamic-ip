@@ -1,6 +1,6 @@
 #syntax=docker/dockerfile:1
 
-ARG KUBERNETES_VERSION="v1.37.3"
+ARG KUBERNETES_VERSION="v1.37.4"
 
 FROM registry.k8s.io/kubectl:$KUBERNETES_VERSION AS kubectl
 FROM alpine:3.25.0 AS base
